@@ -1,0 +1,10 @@
+# Laravel
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+/.env
+.DS_Store
+Thumbs.db
+npm-debug.log
+yarn-error.log
